@@ -6,76 +6,40 @@ const Projects: React.FC = () => {
 
   const projects = [
     {
-      title: "She-Cents",
-      description: "A comprehensive financial management platform designed specifically for women to track expenses, manage budgets, set financial goals, and gain insights into spending patterns. Features include expense categorization, budget alerts, and financial analytics.",
-      image: "https://images.pexels.com/photos/4386321/pexels-photo-4386321.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Chart.js", "Tailwind CSS"],
-      github: "https://github.com/siddhi-agarwal25",
-      live: "https://she-cents.vercel.app/",
+      title: "Prescripto",
+      description: "A comprehensive healthcare appointment management platform that streamlines the doctor-patient interaction process. Features include intelligent slot-based appointment scheduling, multi-specialty doctor discovery, integrated payment processing, and dedicated dashboards for both patients and healthcare providers to manage appointments and track earnings efficiently.",
+      image: "https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg?auto=compress&cs=tinysrgb&w=600",
+      technologies: ["React", "Node.js", "MongoDB", "Express.js", "Payment Gateway", "JWT"],
+      github: "https://github.com/BhargaviDagde/prescripto_project",
+      live: "#",
       featured: true,
       category: "fullstack",
       status: "completed",
       date: "2024"
     },
     {
-      title: "Task Management Dashboard",
-      description: "A modern task management application with real-time collaboration, drag-and-drop functionality, team workspaces, and productivity analytics. Built with a focus on user experience and performance.",
-      image: "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["React", "TypeScript", "Socket.io", "Express.js", "PostgreSQL", "Redis"],
-      github: "https://github.com/siddhi-agarwal25",
+      title: "DeepFake Detection System",
+      description: "An advanced AI-powered system designed to identify and classify manipulated media content. Utilizing deep learning and Generative Adversarial Networks (GANs), this model processes video content to distinguish between authentic and deepfake media. The project addresses critical concerns in digital media authenticity, combating misinformation, fake news, and malicious content manipulation across social media platforms and digital ecosystems.",
+      image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=600",
+      technologies: ["Python", "TensorFlow", "Deep Learning", "GANs", "Computer Vision", "OpenCV"],
+      github: "https://github.com/BhargaviDagde/DeepFake-Detection",
       live: "#",
       featured: true,
-      category: "fullstack",
-      status: "in-progress",
+      category: "algorithms",
+      status: "completed",
       date: "2024"
-    },
-    {
-      title: "Weather Forecast App",
-      description: "A responsive weather application with location-based forecasts, interactive weather maps, severe weather alerts, and detailed weather analytics. Supports multiple cities and provides 7-day forecasts.",
-      image: "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["JavaScript", "Weather API", "Chart.js", "CSS3", "Local Storage"],
-      github: "https://github.com/siddhi-agarwal25",
-      live: "#",
-      featured: false,
-      category: "frontend",
-      status: "completed",
-      date: "2023"
-    },
-    {
-      title: "E-Commerce Platform",
-      description: "A complete e-commerce solution with product catalog, shopping cart, payment integration, order management, and admin dashboard. Features include user authentication, inventory tracking, and sales analytics.",
-      image: "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["React", "Node.js", "Stripe", "MongoDB", "JWT", "Cloudinary"],
-      github: "https://github.com/siddhi-agarwal25",
-      live: "#",
-      featured: false,
-      category: "fullstack",
-      status: "completed",
-      date: "2023"
     },
     {
       title: "Portfolio Website",
       description: "A responsive portfolio website showcasing projects, skills, and experience. Built with modern web technologies and optimized for performance and accessibility.",
       image: "https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=600",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
-      github: "https://github.com/siddhi-agarwal25",
+      github: "https://github.com/BhargaviDagde",
       live: "#",
       featured: false,
       category: "frontend",
       status: "completed",
       date: "2024"
-    },
-    {
-      title: "Algorithm Visualizer",
-      description: "An interactive tool for visualizing sorting and pathfinding algorithms. Helps students understand algorithmic concepts through visual representation and step-by-step execution.",
-      image: "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["JavaScript", "Canvas API", "CSS3", "Algorithms"],
-      github: "https://github.com/siddhi-agarwal25",
-      live: "#",
-      featured: false,
-      category: "algorithms",
-      status: "completed",
-      date: "2023"
     }
   ];
 
@@ -214,7 +178,7 @@ const Projects: React.FC = () => {
 
         <div className="text-center mt-12">
           <a
-            href="https://github.com/siddhi-agarwal25"
+            href="https://github.com/BhargaviDagde"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300"

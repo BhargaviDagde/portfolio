@@ -9,7 +9,8 @@ const Hero: React.FC = () => {
   const titles = [
     "Full Stack Developer",
     "Problem Solver",
-    "Tech Enthusiast"
+    "Tech Enthusiast",
+    "Machine Learning"
   ];
 
   useEffect(() => {
@@ -40,25 +41,19 @@ const Hero: React.FC = () => {
   const socialLinks = [
     {
       icon: <Github size={24} />,
-      href: "https://github.com/siddhi-agarwal25",
+      href: "https://github.com/BhargaviDagde",
       label: "GitHub",
       color: "hover:text-gray-900 dark:hover:text-white"
     },
     {
-      icon: <Linkedin size={24} />,
-      href: "https://linkedin.com/in/siddhii1312",
-      label: "LinkedIn",
-      color: "hover:text-blue-600"
-    },
-    {
       icon: <ExternalLink size={24} />,
-      href: "https://leetcode.com/u/siddhi_13/",
+      href: "https://leetcode.com/u/Bhargavi_Dagde_847/",
       label: "LeetCode",
       color: "hover:text-orange-500"
     },
     {
       icon: <Mail size={24} />,
-      href: "mailto:agarwalsiddhi1312@gmail.com",
+      href: "mailto:bhargavidagde@gmail.com",
       label: "Email",
       color: "hover:text-red-500"
     }
@@ -72,7 +67,7 @@ const Hero: React.FC = () => {
             <div className="mb-8">
               <img
                 src="https://images.pexels.com/photos/3184317/pexels-photo-3184317.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop&crop=face"
-                alt="Siddhi Agarwal"
+                alt="Bhargavi Dagde"
                 className="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-white dark:border-gray-800 shadow-xl transform hover:scale-105 transition-transform duration-300"
               />
             </div>
@@ -80,7 +75,7 @@ const Hero: React.FC = () => {
             <h1 className="text-5xl md:text-7xl font-bold text-gray-900 dark:text-white mb-6">
               Hi, I'm{' '}
               <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-teal-600 bg-clip-text text-transparent">
-                Siddhi Agarwal
+                Bhargavi Dagde
               </span>
             </h1>
             
@@ -92,11 +87,9 @@ const Hero: React.FC = () => {
             </div>
             
             <p className="text-lg text-gray-600 dark:text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed">
-              {/* Passionate final year CSE student with expertise in full-stack development, 
-              problem-solving, and creating innovative digital solutions. Always eager to 
-              learn new technologies and tackle challenging projects. */}
-              "Final-year Computer Science student passionate about full-stack development and building impactful
-               digital solutions.Skilled in problem-solving and driven by curiosity, I thrive on learning new technologies and tackling real-world challenges through code."
+              Final-year BTech student in Mathematics and Scientific Computing, passionate about machine learning 
+              and problem-solving. I thrive on building innovative solutions and tackling complex challenges through 
+              code and data-driven approaches.
             </p>
           </div>
 
@@ -116,15 +109,6 @@ const Hero: React.FC = () => {
               View My Work
               <ExternalLink size={20} className="group-hover:translate-x-1 transition-transform duration-300" />
             </button>
-            
-            <a
-              href="https://drive.google.com/file/d/1tpQRsJFvOp8p3yiI0KBwz8L06-SxMvzV/view?usp=drive_link"
-              download
-              className="group border-2 border-teal-600 text-teal-600 dark:text-teal-400 px-8 py-4 rounded-full font-semibold hover:bg-teal-600 hover:text-white dark:hover:text-white transition-all duration-300 flex items-center gap-2"
-            >
-              Download CV
-              <Download size={20} className="group-hover:translate-y-1 transition-transform duration-300" />
-            </a>
           </div>
 
           <div className="animate-fade-in-up delay-500 flex justify-center space-x-6 mb-16">

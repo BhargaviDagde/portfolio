@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Code, Database, Globe, Smartphone, GitBranch, Brain } from 'lucide-react';
+import { Code, Database, Globe, Brain } from 'lucide-react';
 
 const Skills: React.FC = () => {
   const [inView, setInView] = useState(false);
@@ -24,15 +24,39 @@ const Skills: React.FC = () => {
 
   const skillCategories = [
     {
+      title: "Machine Learning & AI",
+      icon: <Brain className="w-6 h-6" />,
+      color: "from-purple-500 to-violet-500",
+      skills: [
+        { name: "Python", level: 90, color: "bg-blue-500" },
+        { name: "Scikit-learn", level: 85, color: "bg-orange-500" },
+        { name: "TensorFlow", level: 80, color: "bg-orange-600" },
+        { name: "Pandas", level: 88, color: "bg-blue-600" },
+        { name: "NumPy", level: 87, color: "bg-cyan-500" }
+      ]
+    },
+    {
+      title: "Data Science & Visualization",
+      icon: <Database className="w-6 h-6" />,
+      color: "from-teal-500 to-cyan-500",
+      skills: [
+        { name: "Matplotlib", level: 82, color: "bg-blue-500" },
+        { name: "Seaborn", level: 80, color: "bg-cyan-600" },
+        { name: "SQL", level: 85, color: "bg-blue-700" },
+        { name: "Data Analysis", level: 83, color: "bg-purple-500" },
+        { name: "Statistics", level: 88, color: "bg-indigo-500" }
+      ]
+    },
+    {
       title: "Frontend Development",
       icon: <Globe className="w-6 h-6" />,
       color: "from-blue-500 to-cyan-500",
       skills: [
-        { name: "React", level: 90, color: "bg-blue-500" },
+        { name: "React", level: 85, color: "bg-blue-500" },
         { name: "JavaScript", level: 88, color: "bg-yellow-500" },
-        { name: "TypeScript", level: 82, color: "bg-blue-600" },
-        { name: "HTML/CSS", level: 92, color: "bg-orange-500" },
-        { name: "Tailwind CSS", level: 85, color: "bg-cyan-500" }
+        { name: "TypeScript", level: 78, color: "bg-blue-600" },
+        { name: "HTML/CSS", level: 90, color: "bg-orange-500" },
+        { name: "Tailwind CSS", level: 82, color: "bg-cyan-500" }
       ]
     },
     {
@@ -40,59 +64,35 @@ const Skills: React.FC = () => {
       icon: <Code className="w-6 h-6" />,
       color: "from-green-500 to-emerald-500",
       skills: [
-        { name: "Node.js", level: 85, color: "bg-green-600" },
-        { name: "Express.js", level: 83, color: "bg-gray-700" },
-        { name: "Python", level: 78, color: "bg-blue-500" },
-        { name: "RESTful APIs", level: 87, color: "bg-purple-500" },
-        { name: "GraphQL", level: 70, color: "bg-pink-500" }
-      ]
-    },
-    {
-      title: "Database & Storage",
-      icon: <Database className="w-6 h-6" />,
-      color: "from-purple-500 to-violet-500",
-      skills: [
-        { name: "MongoDB", level: 82, color: "bg-green-500" },
-        { name: "PostgreSQL", level: 75, color: "bg-blue-600" },
-        { name: "Redis", level: 68, color: "bg-red-500" },
-        { name: "Firebase", level: 80, color: "bg-yellow-500" },
-        { name: "Supabase", level: 77, color: "bg-green-600" }
-      ]
-    },
-    {
-      title: "DevOps & Tools",
-      icon: <GitBranch className="w-6 h-6" />,
-      color: "from-orange-500 to-red-500",
-      skills: [
-        { name: "Git & GitHub", level: 90, color: "bg-gray-800" },
-        { name: "Docker", level: 70, color: "bg-blue-500" },
-        { name: "AWS", level: 65, color: "bg-orange-500" },
-        { name: "Vercel", level: 88, color: "bg-black" },
-        { name: "Linux", level: 75, color: "bg-yellow-600" }
+        { name: "Node.js", level: 80, color: "bg-green-600" },
+        { name: "Express.js", level: 78, color: "bg-gray-700" },
+        { name: "RESTful APIs", level: 82, color: "bg-purple-500" },
+        { name: "MongoDB", level: 80, color: "bg-green-500" },
+        { name: "PostgreSQL", level: 70, color: "bg-blue-600" }
       ]
     },
     {
       title: "Programming Languages",
-      icon: <Brain className="w-6 h-6" />,
-      color: "from-teal-500 to-cyan-500",
+      icon: <Code className="w-6 h-6" />,
+      color: "from-orange-500 to-red-500",
       skills: [
-        { name: "JavaScript", level: 90, color: "bg-yellow-500" },
-        { name: "TypeScript", level: 82, color: "bg-blue-600" },
-        { name: "Python", level: 78, color: "bg-blue-500" },
-        { name: "Java", level: 75, color: "bg-red-500" },
-        { name: "C++", level: 72, color: "bg-blue-700" }
+        { name: "Python", level: 90, color: "bg-blue-500" },
+        { name: "JavaScript", level: 88, color: "bg-yellow-500" },
+        { name: "C++", level: 82, color: "bg-blue-700" },
+        { name: "C", level: 80, color: "bg-blue-800" },
+        { name: "SQL", level: 85, color: "bg-blue-600" }
       ]
     },
     {
-      title: "Mobile Development",
-      icon: <Smartphone className="w-6 h-6" />,
+      title: "Data Structures & Algorithms",
+      icon: <Brain className="w-6 h-6" />,
       color: "from-pink-500 to-rose-500",
       skills: [
-        { name: "React Native", level: 75, color: "bg-blue-500" },
-        { name: "Flutter", level: 68, color: "bg-cyan-500" },
-        { name: "Expo", level: 70, color: "bg-black" },
-        { name: "PWA", level: 80, color: "bg-purple-500" },
-        { name: "Mobile UI/UX", level: 77, color: "bg-pink-500" }
+        { name: "Problem Solving", level: 88, color: "bg-purple-600" },
+        { name: "Data Structures", level: 85, color: "bg-pink-500" },
+        { name: "Algorithms", level: 83, color: "bg-rose-500" },
+        { name: "Competitive Programming", level: 80, color: "bg-red-500" },
+        { name: "LeetCode", level: 82, color: "bg-orange-500" }
       ]
     }
   ];
@@ -158,7 +158,7 @@ const Skills: React.FC = () => {
               Currently Learning
             </h3>
             <div className="flex flex-wrap justify-center gap-4">
-              {['Machine Learning', 'DevOps', 'Cloud Computing', 'Microservices'].map((skill) => (
+              {['Deep Learning', 'Neural Networks', 'Natural Language Processing', 'Computer Vision', 'MLOps'].map((skill) => (
                 <span
                   key={skill}
                   className="px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-medium hover:shadow-lg hover:scale-105 transition-all duration-300"

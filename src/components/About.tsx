@@ -10,8 +10,8 @@ const About: React.FC = () => {
     },
     {
       icon: <Brain className="w-6 h-6" />,
-      title: "Problem Solving",
-      description: "Strong algorithmic thinking with 100+ problems solved on competitive platforms"
+      title: "Machine Learning",
+      description: "Passionate about building intelligent systems and data-driven solutions"
     },
     {
       icon: <BookOpen className="w-6 h-6" />,
@@ -31,7 +31,7 @@ const About: React.FC = () => {
     {
       icon: <Award className="w-6 h-6" />,
       title: "Academic Excellence",
-      description: "Consistent performance in Computer Science Engineering curriculum"
+      description: "BTech in Mathematics and Scientific Computing with strong analytical foundation"
     }
   ];
 
@@ -52,26 +52,27 @@ const About: React.FC = () => {
           <div className="space-y-6">
             <div className="prose prose-lg dark:prose-invert">
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                I'm a passionate final year Computer Science Engineering student with a deep love 
-                for technology and innovation. My journey in software development has been driven 
+                I'm a passionate final year BTech student in Mathematics and Scientific Computing with a deep love 
+                for machine learning and problem-solving. My journey in technology has been driven 
                 by curiosity and a desire to create meaningful solutions that make a difference.
               </p>
               
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                Throughout my academic journey, I've developed expertise in full-stack development, 
+                Throughout my academic journey, I've developed expertise in full-stack development and machine learning, 
                 with hands-on experience in modern frameworks and technologies. I enjoy the entire 
-                development lifecycle - from conceptualizing ideas to deploying production-ready applications.
+                development lifecycle - from conceptualizing ideas to deploying production-ready applications, 
+                with a special focus on data-driven solutions.
               </p>
 
               <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
                 When I'm not coding, you'll find me solving algorithmic challenges on platforms like 
-                LeetCode, contributing to open source projects, or exploring emerging technologies. 
+                LeetCode, exploring machine learning models, or diving into emerging technologies. 
                 I believe in continuous learning and staying updated with industry trends.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-3 pt-4">
-              {['JavaScript', 'React', 'Node.js', 'Python', 'MongoDB', 'Express.js', 'Git', 'Algorithms'].map((skill) => (
+              {['JavaScript', 'React', 'Node.js', 'MongoDB', 'Express.js', 'HTML', 'CSS', 'Data Structures & Algorithms', 'C++', 'Python', 'C', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'SQL', 'Scikit-learn', 'TensorFlow', 'Git'].map((skill) => (
                 <span
                   key={skill}
                   className="px-4 py-2 bg-gradient-to-r from-blue-100 to-purple-100 dark:from-blue-900 dark:to-purple-900 text-blue-800 dark:text-blue-200 rounded-full text-sm font-medium hover:scale-105 transition-transform duration-200"

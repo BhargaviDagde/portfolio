@@ -46,7 +46,7 @@ const Header: React.FC<HeaderProps> = ({ darkMode, toggleDarkMode }) => {
       <nav className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <div className="text-2xl font-bold text-gray-900 dark:text-white">
-            SA
+            BD
           </div>
 
           {/* Desktop Navigation */}

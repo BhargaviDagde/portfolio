@@ -6,29 +6,43 @@ const Experience: React.FC = () => {
     {
       type: 'education',
       title: 'Bachelor of Technology',
-      subtitle: 'Computer Science Engineering',
+      subtitle: 'Mathematics and Scientific Computing',
       organization: 'University/College',
-      period: '2021 - 2025',
-      description: 'Currently in final year with strong academic performance. Specializing in software development, data structures, algorithms, and emerging technologies. Active participation in coding competitions and technical events.',
+      period: '2023 - 2027',
+      description: 'Currently in third year with strong academic performance. Specializing in machine learning, data structures, algorithms, and mathematical modeling. Active participation in coding competitions and technical events.',
       icon: <GraduationCap className="w-5 h-5" />,
       achievements: [
-        'Consistent academic performance throughout the program',
+        'Strong foundation in mathematics and computational methods',
         'Active member of coding club and technical societies',
         'Participated in multiple hackathons and coding competitions'
       ]
     },
     {
+      type: 'certification',
+      title: 'Machine Learning Certification',
+      subtitle: 'Advanced Machine Learning Program',
+      organization: 'IIIT Hyderabad',
+      period: '2025',
+      description: 'Completed comprehensive machine learning certification program from one of India\'s premier technology institutes. Gained in-depth knowledge of supervised and unsupervised learning, neural networks, deep learning architectures, and practical implementation of ML algorithms.',
+      icon: <Award className="w-5 h-5" />,
+      achievements: [
+        'Mastered core ML algorithms and deep learning techniques',
+        'Hands-on experience with real-world datasets and projects',
+        'Certification from prestigious IIIT Hyderabad'
+      ]
+    },
+    {
       type: 'project',
-      title: 'She-Cents Development',
-      subtitle: 'Full Stack Developer & Creator',
-      organization: 'Personal Project',
-      period: 'Jan 2024 - Mar 2024',
-      description: 'Developed a comprehensive financial management platform specifically designed for women. Led the entire development lifecycle from concept to deployment, implementing modern web technologies and user-centric design.',
+      title: 'DeepFake Detection Development',
+      subtitle: 'Machine Learning Engineer',
+      organization: 'Academic Project',
+      period: '2025',
+      description: 'Developed an advanced AI-powered system to identify and classify manipulated media content using deep learning and GANs. Successfully built a model that processes video content to distinguish between authentic and deepfake media, addressing critical concerns in digital media authenticity.',
       icon: <Code className="w-5 h-5" />,
       achievements: [
-        'Successfully deployed live application with user authentication',
-        'Implemented responsive design and intuitive user interface',
-        'Integrated secure payment processing and data analytics'
+        'Implemented deep learning models for video classification',
+        'Achieved high accuracy in deepfake detection',
+        'Applied computer vision and neural network techniques'
       ]
     },
     {
@@ -36,41 +50,13 @@ const Experience: React.FC = () => {
       title: 'Competitive Programming',
       subtitle: 'Algorithm Enthusiast',
       organization: 'LeetCode & Online Platforms',
-      period: '2022 - Present',
+      period: '2024 - Present',
       description: 'Actively solving algorithmic problems and improving problem-solving skills across various competitive programming platforms. Focused on data structures, algorithms, and optimization techniques.',
       icon: <Trophy className="w-5 h-5" />,
       achievements: [
-        '100+ problems solved on LeetCode platform',
+        'Solved numerous problems on LeetCode platform',
         'Strong foundation in data structures and algorithms',
         'Regular participation in coding contests'
-      ]
-    },
-    {
-      type: 'learning',
-      title: 'Open Source Contributions',
-      subtitle: 'Community Developer',
-      organization: 'GitHub & Open Source Projects',
-      period: '2023 - Present',
-      description: 'Contributing to open source projects and building a portfolio of diverse development projects. Focused on web development, documentation, and community engagement.',
-      icon: <Target className="w-5 h-5" />,
-      achievements: [
-        'Multiple contributions to open source repositories',
-        'Built and maintained personal projects on GitHub',
-        'Collaborative development experience'
-      ]
-    },
-    {
-      type: 'certification',
-      title: 'Web Development Bootcamp',
-      subtitle: 'Full Stack Development',
-      organization: 'Online Learning Platform',
-      period: '2022',
-      description: 'Completed comprehensive web development bootcamp covering modern web technologies, best practices, and industry standards. Gained hands-on experience with full-stack development.',
-      icon: <BookOpen className="w-5 h-5" />,
-      achievements: [
-        'Mastered modern JavaScript frameworks and libraries',
-        'Learned backend development and database management',
-        'Built multiple full-stack applications'
       ]
     }
   ];

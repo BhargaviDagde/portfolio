@@ -22,8 +22,16 @@ const Contact: React.FC = () => {
     e.preventDefault();
     setIsSubmitting(true);
     
+    // Create mailto link with form data
+    const mailtoLink = `mailto:bhargavidagde@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(
+      `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
+    )}`;
+    
+    // Open default email client
+    window.location.href = mailtoLink;
+    
     // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1500));
+    await new Promise(resolve => setTimeout(resolve, 1000));
     
     setIsSubmitting(false);
     setIsSubmitted(true);
@@ -37,15 +45,15 @@ const Contact: React.FC = () => {
     {
       icon: <Mail className="w-6 h-6" />,
       title: "Email",
-      content: "agarwalsiddhi1312@gmail.com",
-      link: "mailto:agarwalsiddhi1312@gmail.com",
+      content: "bhargavidagde@gmail.com",
+      link: "mailto:bhargavidagde@gmail.com",
       description: "Send me an email anytime"
     },
     {
       icon: <Phone className="w-6 h-6" />,
       title: "Phone",
-      content: "+91 XXX XXX XXXX",
-      link: "tel:+91XXXXXXXXXX",
+      content: "+91 7385126563",
+      link: "tel:+917385126563",
       description: "Call me for quick discussion"
     },
     {
@@ -61,23 +69,16 @@ const Contact: React.FC = () => {
     {
       icon: <Github className="w-6 h-6" />,
       name: "GitHub",
-      url: "https://github.com/siddhi-agarwal25",
+      url: "https://github.com/BhargaviDagde",
       color: "hover:bg-gray-900 hover:text-white",
       followers: "Follow my code"
     },
     {
-      icon: <Linkedin className="w-6 h-6" />,
-      name: "LinkedIn",
-      url: "https://linkedin.com/in/siddhii1312",
-      color: "hover:bg-blue-600 hover:text-white",
-      followers: "Professional network"
-    },
-    {
       icon: <ExternalLink className="w-6 h-6" />,
       name: "LeetCode",
-      url: "https://leetcode.com/u/siddhi_13/",
+      url: "https://leetcode.com/u/Bhargavi_Dagde_847/",
       color: "hover:bg-orange-500 hover:text-white",
-      followers: "100+ problems solved"
+      followers: "Problem solving journey"
     }
   ];
 
